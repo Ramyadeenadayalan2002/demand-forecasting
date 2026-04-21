@@ -154,4 +154,4 @@ MIT License — feel free to use and adapt for your own projects.
 ---
 
 ## 🙋 Author
-**Your Name** — [LinkedIn](https://linkedin.com) | [GitHub](https://github.com)
+**Your Name** — [LinkedIn](https://www.linkedin.com/in/ramya-deenadayalan-794a55363/) | [GitHub](https://github.com/Ramyadeenadayalan2002)
